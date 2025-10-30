@@ -1,0 +1,1 @@
+Co Ni Cr Ti

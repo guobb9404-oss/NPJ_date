@@ -1,0 +1,38 @@
+!------------CrystalObitalBasis--------------
+!useRecommendedBasisFunctions
+usebasisset pbeVaspFit2015
+!includeOrbitals s p d
+basisfunctions Ni 3d 4s 4p
+basisfunctions Cr 3d 4s 4p
+basisfunctions Co 3d 4s 4p
+basisfunctions V 3d 4s 4p 
+!autoRotate
+!writeBasisFunctions
+!writeMatricesToFile
+!---------------SaveProjection---------------
+!saveProjectionToFile
+loadProjectionFromFile
+!---------------AtomBonds-------------------
+cohpGenerator from  2.40 to 3.0 
+!cohpGenerator from 0 to 4 orbitalWise
+!cohpGenerator from 0 to 4 around 3 
+!cohpbetween atom 1 and atom 4 orbitalWise
+!-----------------PlotOptions----------------
+COHPstartEnergy  -16
+COHPendEnergy     6
+!-----------PostProcessing-----------------
+DensityOfEnergy
+!BWDF
+!BWDFCOHP
+skipDOS
+!LSODOS
+skipCOOP
+skipCOHP
+!skipCOBI
+skipPopulationAnalysis
+skipGrossPopulation
+skipMadelungEnergy
+!createFatband Ga 4s 4p
+!createFatband Ni 3d_xy 3d_xz 3d_yz 3d_z^2 3d_x^2-y^2
+!kSpaceCOHP
+!printPAWRealSpaceWavefunction 1
